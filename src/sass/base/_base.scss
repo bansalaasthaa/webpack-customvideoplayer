@@ -1,0 +1,22 @@
+@use '../abstracts/variables' as *;
+
+* {
+    box-sizing: border-box;
+    font-family: sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background: $bg-color;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.page-title {
+    margin-bottom: 20px;
+    color: $text-color;
+}

@@ -1,0 +1,46 @@
+@use '../abstracts/variables' as *;
+
+.video-player {
+    &__controls {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: $black-low;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        opacity: 0;
+
+        @media (max-width: 768px) {
+            opacity: 1;
+            background: $black-mid;
+        }
+    }
+
+    &:hover &__controls,
+    &__controls:focus-within {
+        opacity: 1;
+    }
+
+    &__controls-main {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        @media (max-width: 540px) {
+            flex-wrap: wrap;
+        }
+    }
+
+    &__group {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+
+        @media (max-width: 400px) {
+            gap: 8px;
+        }
+    }
+}

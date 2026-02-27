@@ -1,0 +1,30 @@
+@use '../abstracts/variables' as *;
+
+.video-player {
+    &__btn {
+        background: none;
+        border: none;
+        color: $white;
+        cursor: pointer;
+        padding: 5px;
+        opacity: 0.9;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &:hover {
+            opacity: 1;
+        }
+
+        &:disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
+        }
+    }
+
+    &__icon {
+        width: 24px;
+        height: 24px;
+        display: block;
+    }
+}

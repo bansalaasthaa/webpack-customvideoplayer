@@ -1,0 +1,15 @@
+@use '../abstracts/variables' as *;
+
+.video-player {
+    position: relative;
+    max-width: 900px;
+    width: 100%;
+    margin: 40px auto;
+    background: $video-bg;
+
+    &__media {
+        width: 100%;
+        display: block;
+        cursor: pointer;
+    }
+}

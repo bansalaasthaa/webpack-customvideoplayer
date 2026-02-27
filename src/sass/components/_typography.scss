@@ -1,0 +1,36 @@
+@use '../abstracts/variables' as *;
+
+.video-player {
+    &__time {
+        color: $white;
+        font-size: 14px;
+        min-width: 100px;
+
+        @media (max-width: 540px) {
+            min-width: auto;
+        }
+
+        @media (max-width: 400px) {
+            font-size: 11px;
+        }
+    }
+
+    &__speed-select {
+        background: transparent;
+        color: $white;
+        border: 1px solid $white;
+        padding: 2px 5px;
+        font-size: 12px;
+        cursor: pointer;
+        outline: none;
+
+        &:hover {
+            background: $white-ultra-low;
+        }
+    }
+
+    &__speed-option {
+        background: $video-bg;
+        color: $white;
+    }
+}
